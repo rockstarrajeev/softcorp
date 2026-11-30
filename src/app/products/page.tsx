@@ -351,6 +351,38 @@ export default function ProductsPage() {
                     </div>
                   </div>
 
+                  {/* Direct Quick Actions for SDM */}
+                  {isSDM && (
+                    <div
+                      className="pt-4 mt-4 border-t border-white/10 flex flex-wrap items-center gap-2"
+                      onClick={(e) => e.stopPropagation()}
+                    >
+                      <a
+                        href={product.storeUrl || "https://apps.microsoft.com/detail/9N8SSW2TCSMG?hl=en-us&gl=IN&ocid=pdpshare"}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex-1 min-w-[140px] h-9 px-3 rounded-xl font-bold text-xs bg-gradient-to-r from-amber-500 to-amber-600 text-slate-950 flex items-center justify-center gap-1.5 hover:brightness-110 shadow-md shadow-amber-500/20 transition-all text-center"
+                      >
+                        <FaMicrosoft size={13} /> Microsoft Store
+                      </a>
+                      <a
+                        href={product.downloadUrl}
+                        download={product.installerFileName}
+                        className="h-9 px-3 rounded-xl font-bold text-xs bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/30 text-amber-300 flex items-center justify-center gap-1.5 transition-all cursor-pointer"
+                      >
+                        <FiDownload size={13} /> Setup (.exe)
+                      </a>
+                      <a
+                        href={product.edgeAddonUrl || "https://microsoftedge.microsoft.com/addons/detail/softcorp-download-manager/mcienjademjcjoakphjdecomjakfmlmm"}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="h-9 px-3 rounded-xl font-bold text-xs bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/30 text-cyan-300 flex items-center justify-center gap-1.5 transition-all"
+                      >
+                        <FaEdge size={13} /> Edge Add-on
+                      </a>
+                    </div>
+                  )}
+
                   {/* Symmetrical Card Footer: Price / Access & Interaction Cue */}
                   <div className="pt-5 mt-6 border-t border-white/10 flex items-center justify-between gap-3">
                     {/* Left: Pricing / Access Status */}
