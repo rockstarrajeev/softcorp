@@ -63,7 +63,7 @@ export const udyamServicesList: UdyamServiceItem[] = [
         icon: FiLayout,
         startingPrice: 14999,
         inrPrice: 14999,
-        usdPrice: 199,
+        usdPrice: 176,
         pricingModel: "fixed",
         portalSlug: "landing-page-funnel",
         deliverables: [
@@ -104,7 +104,7 @@ export const udyamServicesList: UdyamServiceItem[] = [
         icon: FiCode,
         startingPrice: 24999,
         inrPrice: 24999,
-        usdPrice: 349,
+        usdPrice: 294,
         pricingModel: "fixed",
         portalSlug: "website-layout-design",
         deliverables: [
@@ -145,7 +145,7 @@ export const udyamServicesList: UdyamServiceItem[] = [
         icon: FiShoppingBag,
         startingPrice: 34999,
         inrPrice: 34999,
-        usdPrice: 499,
+        usdPrice: 412,
         pricingModel: "fixed",
         portalSlug: "ecommerce-store-setup",
         deliverables: [
@@ -186,7 +186,7 @@ export const udyamServicesList: UdyamServiceItem[] = [
         icon: FiGlobe,
         startingPrice: 49999,
         inrPrice: 49999,
-        usdPrice: 699,
+        usdPrice: 588,
         pricingModel: "fixed",
         portalSlug: "web-architecture-platforms",
         deliverables: [
@@ -227,7 +227,7 @@ export const udyamServicesList: UdyamServiceItem[] = [
         icon: FiLayers,
         startingPrice: 79999,
         inrPrice: 79999,
-        usdPrice: 1099,
+        usdPrice: 941,
         pricingModel: "fixed",
         portalSlug: "fullstack-mvp-builder",
         deliverables: [
@@ -268,7 +268,7 @@ export const udyamServicesList: UdyamServiceItem[] = [
         icon: FiRefreshCw,
         startingPrice: 39999,
         inrPrice: 39999,
-        usdPrice: 549,
+        usdPrice: 471,
         pricingModel: "fixed",
         portalSlug: "headless-migration",
         deliverables: [
@@ -309,7 +309,7 @@ export const udyamServicesList: UdyamServiceItem[] = [
         icon: FiMessageSquare,
         startingPrice: 29999,
         inrPrice: 29999,
-        usdPrice: 429,
+        usdPrice: 353,
         pricingModel: "fixed",
         portalSlug: "ai-support-chatbot",
         deliverables: [
@@ -350,7 +350,7 @@ export const udyamServicesList: UdyamServiceItem[] = [
         icon: FiCpu,
         startingPrice: 54999,
         inrPrice: 54999,
-        usdPrice: 799,
+        usdPrice: 647,
         pricingModel: "fixed",
         portalSlug: "autonomous-ai-workflows",
         deliverables: [
@@ -391,7 +391,7 @@ export const udyamServicesList: UdyamServiceItem[] = [
         icon: FiShare2,
         startingPrice: 24999,
         inrPrice: 24999,
-        usdPrice: 349,
+        usdPrice: 294,
         pricingModel: "fixed",
         portalSlug: "api-workflow-automation",
         deliverables: [
@@ -432,7 +432,7 @@ export const udyamServicesList: UdyamServiceItem[] = [
         icon: FiHardDrive,
         startingPrice: 19999,
         inrPrice: 19999,
-        usdPrice: 279,
+        usdPrice: 235,
         pricingModel: "fixed",
         portalSlug: "local-ai-host-setup",
         deliverables: [
@@ -473,7 +473,7 @@ export const udyamServicesList: UdyamServiceItem[] = [
         icon: FiTerminal,
         startingPrice: 24999,
         inrPrice: 24999,
-        usdPrice: 349,
+        usdPrice: 294,
         pricingModel: "fixed",
         portalSlug: "chrome-extension-engineering",
         deliverables: [
@@ -514,7 +514,7 @@ export const udyamServicesList: UdyamServiceItem[] = [
         icon: FiTrendingUp,
         startingPrice: 24999,
         inrPrice: 24999,
-        usdPrice: 349,
+        usdPrice: 294,
         pricingModel: "fixed",
         portalSlug: "algo-trading-automation",
         deliverables: [
@@ -555,7 +555,7 @@ export const udyamServicesList: UdyamServiceItem[] = [
         icon: FiDatabase,
         startingPrice: 19999,
         inrPrice: 19999,
-        usdPrice: 279,
+        usdPrice: 235,
         pricingModel: "fixed",
         portalSlug: "web-scraping-engine",
         deliverables: [
@@ -596,7 +596,7 @@ export const udyamServicesList: UdyamServiceItem[] = [
         icon: FiSmartphone,
         startingPrice: 89999,
         inrPrice: 89999,
-        usdPrice: 1299,
+        usdPrice: 1059,
         pricingModel: "fixed",
         portalSlug: "mobile-app-mvp",
         deliverables: [
@@ -637,7 +637,7 @@ export const udyamServicesList: UdyamServiceItem[] = [
         icon: FiMonitor,
         startingPrice: 49999,
         inrPrice: 49999,
-        usdPrice: 699,
+        usdPrice: 588,
         pricingModel: "fixed",
         portalSlug: "desktop-app-development",
         deliverables: [
@@ -678,7 +678,7 @@ export const udyamServicesList: UdyamServiceItem[] = [
         icon: FiCloud,
         startingPrice: 14999,
         inrPrice: 14999,
-        usdPrice: 199,
+        usdPrice: 176,
         pricingModel: "fixed",
         portalSlug: "cloud-devops-deployment",
         deliverables: [
@@ -719,7 +719,7 @@ export const udyamServicesList: UdyamServiceItem[] = [
         icon: FiPieChart,
         startingPrice: 14999,
         inrPrice: 14999,
-        usdPrice: 199,
+        usdPrice: 176,
         pricingModel: "fixed",
         portalSlug: "finops-cost-optimization",
         deliverables: [
@@ -760,7 +760,7 @@ export const udyamServicesList: UdyamServiceItem[] = [
         icon: FiZap,
         startingPrice: 12999,
         inrPrice: 12999,
-        usdPrice: 169,
+        usdPrice: 153,
         pricingModel: "fixed",
         portalSlug: "seo-speed-optimization",
         deliverables: [
@@ -801,7 +801,7 @@ export const udyamServicesList: UdyamServiceItem[] = [
         icon: FiAlertTriangle,
         startingPrice: 9999,
         inrPrice: 9999,
-        usdPrice: 149,
+        usdPrice: 118,
         pricingModel: "fixed",
         portalSlug: "emergency-hotfix-recovery",
         deliverables: [
@@ -842,7 +842,7 @@ export const udyamServicesList: UdyamServiceItem[] = [
         icon: FiServer,
         startingPrice: 24999,
         inrPrice: 24999,
-        usdPrice: 349,
+        usdPrice: 294,
         pricingModel: "monthly",
         portalSlug: "it-infrastructure-support",
         deliverables: [

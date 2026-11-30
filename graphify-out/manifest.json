@@ -265,8 +265,8 @@
     "semantic_hash": ""
   },
   "src/utils/serviceData.ts": {
-    "mtime": 1794825081.4491441,
-    "ast_hash": "b577f2393b9c877e82c4eacf59238208",
+    "mtime": 1796030993.6497462,
+    "ast_hash": "c180744034e68b18b6f145ed2cf3750c",
     "semantic_hash": ""
   },
   "test_query.ts": {
@@ -570,8 +570,8 @@
     "semantic_hash": ""
   },
   "src/lib/products.ts": {
-    "mtime": 1796029743.2097676,
-    "ast_hash": "e409c6bb9e25e0bf478f4a96a753f290",
+    "mtime": 1796031041.5022922,
+    "ast_hash": "4fd16eb379a37b7459be7e1e7a5e7f45",
     "semantic_hash": ""
   },
   "src/app/about/page.tsx": {
