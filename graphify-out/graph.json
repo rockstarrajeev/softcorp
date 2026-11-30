@@ -744,7 +744,7 @@
       "label": "ServicesTab()",
       "file_type": "code",
       "source_file": "src/app/admin/AdminDashboardClient.tsx",
-      "source_location": "L1192",
+      "source_location": "L1202",
       "id": "admin_admindashboardclient_servicestab",
       "community": 4,
       "norm_label": "servicestab()"
@@ -753,7 +753,7 @@
       "label": "MessagesTab()",
       "file_type": "code",
       "source_file": "src/app/admin/AdminDashboardClient.tsx",
-      "source_location": "L1225",
+      "source_location": "L1235",
       "id": "admin_admindashboardclient_messagestab",
       "community": 4,
       "norm_label": "messagestab()"
@@ -762,7 +762,7 @@
       "label": "ClientsTab()",
       "file_type": "code",
       "source_file": "src/app/admin/AdminDashboardClient.tsx",
-      "source_location": "L1305",
+      "source_location": "L1315",
       "id": "admin_admindashboardclient_clientstab",
       "community": 4,
       "norm_label": "clientstab()"
@@ -1572,7 +1572,7 @@
       "label": "ProfileTab()",
       "file_type": "code",
       "source_file": "src/app/dashboard/ClientDashboardClient.tsx",
-      "source_location": "L1406",
+      "source_location": "L1411",
       "id": "dashboard_clientdashboardclient_profiletab",
       "community": 5,
       "norm_label": "profiletab()"
@@ -1581,7 +1581,7 @@
       "label": "InvoiceModal()",
       "file_type": "code",
       "source_file": "src/app/dashboard/ClientDashboardClient.tsx",
-      "source_location": "L1468",
+      "source_location": "L1473",
       "id": "dashboard_clientdashboardclient_invoicemodal",
       "community": 5,
       "norm_label": "invoicemodal()"
@@ -2004,7 +2004,7 @@
       "label": "useTheme()",
       "file_type": "code",
       "source_file": "src/components/ThemeProvider.tsx",
-      "source_location": "L65",
+      "source_location": "L64",
       "id": "components_themeprovider_usetheme",
       "community": 6,
       "norm_label": "usetheme()"
@@ -8222,5 +8222,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "8d8d107b9a032d48bd8834fe46fb84d53ae5170e"
+  "built_at_commit": "e402632f2d81f189844c22ee09043e38b28bfda0"
 }

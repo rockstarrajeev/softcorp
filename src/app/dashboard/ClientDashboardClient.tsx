@@ -1040,9 +1040,14 @@ function ChatTab({
     // When order focus changes, re-fetch and reset initial load trigger
     useEffect(() => {
         isInitialLoadRef.current = true;
-        fetchMessages(true);
+        const init = setTimeout(() => {
+            fetchMessages(true);
+        }, 0);
         const interval = setInterval(() => fetchMessages(false), 4000);
-        return () => clearInterval(interval);
+        return () => {
+            clearTimeout(init);
+            clearInterval(interval);
+        };
     }, [selectedOrderId]);
 
     // Smart scroll effect: only scrolls on initial mount or when user is already at the bottom

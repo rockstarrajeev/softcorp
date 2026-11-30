@@ -59,7 +59,7 @@ export default async function AdminDashboard() {
             totalMessages,
             totalUnreadChat,
         },
-        orders: (orders as any[]).map((o) => ({
+        orders: orders.map((o) => ({
             id: o.id,
             userId: o.userId,
             clientName: o.user?.name || "Unknown",
@@ -73,7 +73,7 @@ export default async function AdminDashboard() {
             createdAt: o.createdAt.toISOString(),
             paymentStatus: o.payment?.status || "unpaid",
         })),
-        messages: (messages as any[]).map((m) => ({
+        messages: messages.map((m) => ({
             id: m.id,
             name: m.name,
             email: m.email,
@@ -83,7 +83,7 @@ export default async function AdminDashboard() {
             isRead: m.isRead,
             createdAt: m.createdAt.toISOString(),
         })),
-        services: (services as any[]).map((s) => ({
+        services: services.map((s) => ({
             id: s.id,
             name: s.name,
             slug: s.slug,
@@ -93,7 +93,7 @@ export default async function AdminDashboard() {
             pricingModel: s.pricingModel,
             isActive: s.isActive,
         })),
-        clients: (clients as any[]).map((c) => ({
+        clients: clients.map((c) => ({
             id: c.id,
             name: c.name || "No Name",
             email: c.email,

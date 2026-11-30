@@ -18,17 +18,6 @@ const ThemeContext = createContext<ThemeContextType>({
 
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
   const [theme, setThemeState] = useState<Theme>("dark");
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => {
-    // Read saved theme from localStorage, or default to dark
-    const saved = localStorage.getItem("softcorp-theme") as Theme | null;
-    const initialTheme: Theme = saved === "light" ? "light" : "dark";
-
-    setThemeState(initialTheme);
-    applyTheme(initialTheme);
-    setMounted(true);
-  }, []);
 
   const applyTheme = (t: Theme) => {
     const root = document.documentElement;
@@ -42,6 +31,16 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
       root.setAttribute("data-theme", "dark");
     }
   };
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      const saved = localStorage.getItem("softcorp-theme") as Theme | null;
+      const initialTheme: Theme = saved === "light" ? "light" : "dark";
+      setThemeState(initialTheme);
+      applyTheme(initialTheme);
+    }, 0);
+    return () => clearTimeout(timer);
+  }, []);
 
   const setTheme = (t: Theme) => {
     setThemeState(t);

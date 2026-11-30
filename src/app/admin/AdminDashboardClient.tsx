@@ -780,17 +780,27 @@ function AdminChatTab({
     };
 
     useEffect(() => {
-        fetchClients();
+        const init = setTimeout(() => {
+            fetchClients();
+        }, 0);
         const interval = setInterval(fetchClients, 8000);
-        return () => clearInterval(interval);
+        return () => {
+            clearTimeout(init);
+            clearInterval(interval);
+        };
     }, []);
 
     useEffect(() => {
         if (selectedClientId) {
             isInitialLoadRef.current = true;
-            fetchMessages(selectedClientId, true);
+            const init = setTimeout(() => {
+                fetchMessages(selectedClientId, true);
+            }, 0);
             const interval = setInterval(() => fetchMessages(selectedClientId, false), 4000);
-            return () => clearInterval(interval);
+            return () => {
+                clearTimeout(init);
+                clearInterval(interval);
+            };
         }
     }, [selectedClientId]);
 

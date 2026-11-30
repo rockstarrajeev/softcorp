@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useSyncExternalStore } from "react";
 import { createPortal } from "react-dom";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
@@ -47,11 +47,11 @@ export default function ProductsPage() {
   // Completed Order State
   const [completedLicenseKey, setCompletedLicenseKey] = useState<string | null>(null);
   const [copiedKey, setCopiedKey] = useState(false);
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => {
-    setMounted(true);
-  }, []);
+  const mounted = useSyncExternalStore(
+    () => () => {},
+    () => true,
+    () => false
+  );
 
   // Prevent background scrolling when modal is open
   useEffect(() => {

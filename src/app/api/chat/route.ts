@@ -140,7 +140,7 @@ export async function GET(request: Request) {
 
             return NextResponse.json({
                 success: true,
-                messages: (messages as any[]).map((m) => ({
+                messages: messages.map((m) => ({
                     id: m.id,
                     senderId: m.senderId,
                     receiverId: m.receiverId,
@@ -201,7 +201,7 @@ export async function GET(request: Request) {
         return NextResponse.json({
             success: true,
             unreadCount,
-            messages: (messages as any[]).map((m) => ({
+            messages: messages.map((m) => ({
                 id: m.id,
                 senderId: m.senderId,
                 receiverId: m.receiverId,
@@ -217,7 +217,7 @@ export async function GET(request: Request) {
                     status: m.order.status,
                 } : null,
             })),
-            orders: (orders as any[]).map((o) => ({
+            orders: orders.map((o) => ({
                 id: o.id,
                 serviceName: o.service.name,
                 category: o.service.category,

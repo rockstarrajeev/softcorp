@@ -45,13 +45,13 @@
     "semantic_hash": ""
   },
   "src/app/admin/AdminDashboardClient.tsx": {
-    "mtime": 1794828013.578499,
-    "ast_hash": "3b332117ea4bdb742f31abe5c9cd954f",
+    "mtime": 1796020448.349399,
+    "ast_hash": "b0528191290f3611e872b57889924c14",
     "semantic_hash": ""
   },
   "src/app/admin/page.tsx": {
-    "mtime": 1794826785.4508815,
-    "ast_hash": "3b371b9be4e6a46acf090f10ef98b5fb",
+    "mtime": 1796020438.1001604,
+    "ast_hash": "ee1a5b4d98993e2669f980d712db417d",
     "semantic_hash": ""
   },
   "src/app/ai-solutions/page.tsx": {
@@ -140,8 +140,8 @@
     "semantic_hash": ""
   },
   "src/app/dashboard/ClientDashboardClient.tsx": {
-    "mtime": 1794828013.7627182,
-    "ast_hash": "f5860e428ed3e8a4caef6c7d8304fe50",
+    "mtime": 1796020449.3512466,
+    "ast_hash": "87c2c813fb4497c2317dcb173f33e411",
     "semantic_hash": ""
   },
   "src/app/dashboard/error.tsx": {
@@ -565,8 +565,8 @@
     "semantic_hash": ""
   },
   "src/app/products/page.tsx": {
-    "mtime": 1796013612.112974,
-    "ast_hash": "5bbeba8a7ec27f8a0743681962334834",
+    "mtime": 1796020447.3009324,
+    "ast_hash": "0a251930fb1e5cb15ee5d1ba7bc88956",
     "semantic_hash": ""
   },
   "src/lib/products.ts": {
@@ -600,8 +600,8 @@
     "semantic_hash": ""
   },
   "src/components/ThemeProvider.tsx": {
-    "mtime": 1792748728.0116687,
-    "ast_hash": "a2a0c784059672fe08ee1c47ea28d5c3",
+    "mtime": 1796020444.0893302,
+    "ast_hash": "bd33da240633a26bf48ef21b5b5a9763",
     "semantic_hash": ""
   },
   "src/components/ThemeToggle.tsx": {
@@ -665,8 +665,8 @@
     "semantic_hash": ""
   },
   "src/app/api/chat/route.ts": {
-    "mtime": 1794826586.2588425,
-    "ast_hash": "9d4dfb8da38d85c26fa7a6ce9f566c27",
+    "mtime": 1796020442.1484792,
+    "ast_hash": "ede947a230c7e933ff8d7b8c0472dfd5",
     "semantic_hash": ""
   },
   "src/app/api/payments/razorpay/create-order/route.ts": {
