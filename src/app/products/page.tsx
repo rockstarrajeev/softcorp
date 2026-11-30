@@ -351,38 +351,6 @@ export default function ProductsPage() {
                     </div>
                   </div>
 
-                  {/* Direct Quick Actions for SDM */}
-                  {isSDM && (
-                    <div
-                      className="pt-4 mt-4 border-t border-white/10 flex flex-wrap items-center gap-2"
-                      onClick={(e) => e.stopPropagation()}
-                    >
-                      <a
-                        href={product.storeUrl || "https://apps.microsoft.com/detail/9N8SSW2TCSMG?hl=en-us&gl=IN&ocid=pdpshare"}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="flex-1 min-w-[140px] h-9 px-3 rounded-xl font-bold text-xs bg-gradient-to-r from-amber-500 to-amber-600 text-slate-950 flex items-center justify-center gap-1.5 hover:brightness-110 shadow-md shadow-amber-500/20 transition-all text-center"
-                      >
-                        <FaMicrosoft size={13} /> Microsoft Store
-                      </a>
-                      <a
-                        href={product.downloadUrl}
-                        download={product.installerFileName}
-                        className="h-9 px-3 rounded-xl font-bold text-xs bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/30 text-amber-300 flex items-center justify-center gap-1.5 transition-all cursor-pointer"
-                      >
-                        <FiDownload size={13} /> Setup (.exe)
-                      </a>
-                      <a
-                        href={product.edgeAddonUrl || "https://microsoftedge.microsoft.com/addons/detail/softcorp-download-manager/mcienjademjcjoakphjdecomjakfmlmm"}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="h-9 px-3 rounded-xl font-bold text-xs bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/30 text-cyan-300 flex items-center justify-center gap-1.5 transition-all"
-                      >
-                        <FaEdge size={13} /> Edge Add-on
-                      </a>
-                    </div>
-                  )}
-
                   {/* Symmetrical Card Footer: Price / Access & Interaction Cue */}
                   <div className="pt-5 mt-6 border-t border-white/10 flex items-center justify-between gap-3">
                     {/* Left: Pricing / Access Status */}
@@ -424,11 +392,11 @@ export default function ProductsPage() {
                           </span>
                         </div>
                       ) : (
-                        <div className="flex items-baseline gap-1.5">
-                          <span className="text-sm font-extrabold text-white">
+                        <div className="flex items-center gap-2">
+                          <span className="text-sm font-mono font-extrabold text-indigo-200 bg-indigo-500/20 border border-indigo-400/40 px-2.5 py-1 rounded-md shadow-sm shadow-indigo-500/15">
                             {displayPrice}
                           </span>
-                          <span className="text-[11px] text-slate-500">/ one-time license</span>
+                          <span className="text-xs font-medium text-slate-300">One-Time License</span>
                         </div>
                       )}
                     </div>
@@ -583,15 +551,22 @@ export default function ProductsPage() {
                             ) : selectedProduct.isLimitedTimeFree ? (
                               <span className="text-emerald-400">100% Free Showcase License</span>
                             ) : (
-                              <span>One-Time Lifetime License: {currency === "USD" ? `$${selectedProduct.usdPrice} USD` : `₹${selectedProduct.inrPrice} INR`}</span>
+                              <span className="text-indigo-200">One-Time Lifetime License</span>
                             )}
                           </div>
                         </div>
-                        {selectedProduct.id === "sdm" && (
+                        {selectedProduct.id === "sdm" ? (
                           <div className="text-right">
                             <div className="text-[11px] text-slate-400">Access:</div>
                             <div className="text-sm font-extrabold text-amber-400">
                               Free Forever
+                            </div>
+                          </div>
+                        ) : !selectedProduct.isLimitedTimeFree && (
+                          <div className="text-right shrink-0">
+                            <div className="text-[11px] text-slate-400">Price:</div>
+                            <div className="text-base font-mono font-extrabold text-indigo-300 bg-indigo-500/20 border border-indigo-400/40 px-3 py-1 rounded-lg mt-0.5">
+                              {currency === "USD" ? `$${selectedProduct.usdPrice} USD` : `₹${selectedProduct.inrPrice} INR`}
                             </div>
                           </div>
                         )}

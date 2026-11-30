@@ -565,8 +565,8 @@
     "semantic_hash": ""
   },
   "src/app/products/page.tsx": {
-    "mtime": 1796020532.803869,
-    "ast_hash": "0a251930fb1e5cb15ee5d1ba7bc88956",
+    "mtime": 1796030028.6691778,
+    "ast_hash": "294c09b70dcd603af472a6698b002b65",
     "semantic_hash": ""
   },
   "src/lib/products.ts": {
