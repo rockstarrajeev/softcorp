@@ -93,7 +93,7 @@ export const SOFTWARE_PRODUCTS: SoftwareProduct[] = [
     version: "v2.0",
     category: "Fintech & Algorithmic Trading",
     platform: "Self-Hosted Web / Python 3.12+ / Docker",
-    usdPrice: 49.99,
+    usdPrice: 4999,
     inrPrice: 3999,
     installerFileName: "tradeboard-v2.0.zip",
     downloadUrl: "https://docs.algo.wesoftcorp.com",
