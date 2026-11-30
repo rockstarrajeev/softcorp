@@ -2481,7 +2481,7 @@
       "label": "SOFTWARE_PRODUCTS",
       "file_type": "code",
       "source_file": "src/lib/products.ts",
-      "source_location": "L35",
+      "source_location": "L36",
       "id": "lib_products_software_products",
       "community": 32,
       "norm_label": "software_products"
@@ -2490,7 +2490,7 @@
       "label": "generateProductLicense()",
       "file_type": "code",
       "source_file": "src/lib/products.ts",
-      "source_location": "L209",
+      "source_location": "L212",
       "id": "lib_products_generateproductlicense",
       "community": 32,
       "norm_label": "generateproductlicense()"
@@ -7716,9 +7716,9 @@
       "source_file": "MEMORY.md",
       "source_location": "L202",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "memory_workspace_global_memory_checkpoint",
-      "target": "memory_state_checkpoint",
-      "confidence_score": 1.0
+      "target": "memory_state_checkpoint"
     },
     {
       "relation": "contains",
@@ -8222,5 +8222,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "3c9a9c39c9a64493f899d7a96d54e377398abf2a"
+  "built_at_commit": "8d8d107b9a032d48bd8834fe46fb84d53ae5170e"
 }

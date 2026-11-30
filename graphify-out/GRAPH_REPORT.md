@@ -1,7 +1,7 @@
-# Graph Report - softcorp  (2026-11-16)
+# Graph Report - softcorp  (2026-11-30)
 
 ## Corpus Check
-- 88 files · ~148,941 words
+- 88 files · ~149,143 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `3c9a9c39`
+- Built from commit: `8d8d107b`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 

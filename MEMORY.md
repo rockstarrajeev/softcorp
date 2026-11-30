@@ -200,22 +200,16 @@
     - End-to-end message creation, unread counting, and status announcement verified in SQLite.
 
 ## State Checkpoint
-- **Timestamp:** 2026-11-16T16:52:30+05:30
+- **Timestamp:** 2026-11-30T10:05:00+05:30
 - **Session State:** `completed`
-- **Active Task:** Client & Admin Portal Login Enhancements, Live Chat & Status Hub with Isolated Container Scroll, Razorpay Live Payment Gateway, and 20-Service Catalog Expansion.
+- **Active Task:** SDM Store & Edge Add-on Link Integration + Next.js `16.4.6` Security Upgrade
 - **Key Files Modified:**
-  - `src/app/login/page.tsx` — Dual-portal switcher (Client vs Admin), show/hide password, demo credentials assistant, support modal.
-  - `src/app/dashboard/ClientDashboardClient.tsx` — Messages & Support tab, milestone HUD, auto-scroll container fix, printable MSME invoice modal.
-  - `src/app/admin/AdminDashboardClient.tsx` — Client Chat & Status Hub, one-click order status dropdown, auto-scroll container fix.
-  - `src/app/api/chat/route.ts` & `src/app/api/chat/read/route.ts` — Bidirectional messaging API and read receipt endpoints.
-  - `src/app/api/admin/orders/route.ts` — Order status updater with automated system chat announcements.
-  - `prisma/schema.prisma` — Added `ChatMessage` model with user & order relations.
-  - `src/utils/serviceData.ts` & `src/components/sections/Services.tsx` — 20 market-researched digital engineering services with dual INR/USD pricing.
-  - `src/app/api/payments/razorpay/` — Razorpay Standard Checkout with live credentials and HMAC-SHA256 verification.
+  - `src/lib/products.ts` — Updated SDM to `v1.0.2`, added Microsoft Store (`9N8SSW2TCSMG`) and Microsoft Edge Add-on (`mcienjademjcjoakphjdecomjakfmlmm`) URLs, updated package sizes (`89.06 MB .exe / 115.51 MB Store`).
+  - `src/app/page.tsx` & `src/app/products/page.tsx` — Added Microsoft Store, direct `.exe`, and Edge Add-on action buttons for SDM.
+  - `package.json`, `package-lock.json`, `next.config.ts` — Merged `security-upgrade` (Next.js `16.4.2` → `16.4.6`, `experimental.agentUpgrade: "security"`).
 - **Verification Summary:**
   - `npx tsc --noEmit`: 0 errors.
-  - `npm run build`: 41 routes compiled in Turbopack without warnings/errors.
-  - `graphify update .`: 392 nodes, 451 edges refreshed.
+  - `npm run build`: 41 routes compiled cleanly on Next.js `16.4.6`.
 - **Next Action for Next Session:**
   - Production deployment reload on Ubuntu OCI VM (`144.24.147.231`) via `deploy.sh` or user-directed testing.
 

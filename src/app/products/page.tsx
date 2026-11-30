@@ -26,7 +26,7 @@ import {
   FiSmartphone,
   FiMonitor
 } from "react-icons/fi";
-import { FaPaypal, FaMicrosoft, FaGooglePlay } from "react-icons/fa";
+import { FaPaypal, FaMicrosoft, FaGooglePlay, FaEdge } from "react-icons/fa";
 import SpotlightCard from "@/components/ui/SpotlightCard";
 import { SOFTWARE_PRODUCTS, SoftwareProduct, generateProductLicense } from "@/lib/products";
 
@@ -569,16 +569,34 @@ export default function ProductsPage() {
 
                   {/* Pinned Action & Download Options Footer */}
                   <div className="shrink-0 px-5 sm:px-6 py-3.5 border-t border-white/10 bg-slate-950/90 backdrop-blur-md z-10">
-                    {/* SDM: 100% Free Download (.exe) */}
+                    {/* SDM: Microsoft Store + Direct .exe + Edge Add-on */}
                     {selectedProduct.id === "sdm" && (
-                      <div className="space-y-2">
+                      <div className="space-y-2.5">
                         <a
-                          href={selectedProduct.downloadUrl}
-                          download={selectedProduct.installerFileName}
+                          href={selectedProduct.storeUrl || "https://apps.microsoft.com/detail/9N8SSW2TCSMG?hl=en-us&gl=IN&ocid=pdpshare"}
+                          target="_blank"
+                          rel="noopener noreferrer"
                           className="w-full py-2.5 px-4 rounded-xl font-bold text-sm bg-gradient-to-r from-amber-500 via-amber-400 to-amber-500 text-slate-950 flex items-center justify-center gap-2 hover:brightness-110 shadow-lg shadow-amber-500/25 transition-all cursor-pointer text-center"
                         >
-                          <FiDownload size={16} /> Download Free Installer (.exe) — v1.0 (133 MB)
+                          <FaMicrosoft size={16} /> Get on Microsoft Store (Free)
                         </a>
+                        <div className="grid grid-cols-2 gap-2.5">
+                          <a
+                            href={selectedProduct.downloadUrl}
+                            download={selectedProduct.installerFileName}
+                            className="py-2 px-3 rounded-xl font-bold text-xs bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/30 text-amber-300 flex items-center justify-center gap-1.5 transition-all cursor-pointer text-center"
+                          >
+                            <FiDownload size={14} /> Setup (.exe) • 89 MB
+                          </a>
+                          <a
+                            href={selectedProduct.edgeAddonUrl || "https://microsoftedge.microsoft.com/addons/detail/softcorp-download-manager/mcienjademjcjoakphjdecomjakfmlmm"}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="py-2 px-3 rounded-xl font-bold text-xs bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/30 text-cyan-300 flex items-center justify-center gap-1.5 transition-all text-center"
+                          >
+                            <FaEdge size={14} /> Edge Add-on
+                          </a>
+                        </div>
                         <div className="flex items-center justify-between text-[11px] text-slate-400 px-1">
                           <span className="flex items-center gap-1 text-emerald-400 font-medium">
                             <FiCheck size={12} /> SHA256 Verified Clean
@@ -713,13 +731,31 @@ export default function ProductsPage() {
 
                   <div className="shrink-0 px-5 sm:px-6 py-3.5 border-t border-white/10 bg-slate-950/90 flex items-center gap-3">
                     {selectedProduct.id === "sdm" ? (
-                      <a
-                        href={selectedProduct.downloadUrl}
-                        download={selectedProduct.installerFileName}
-                        className="flex-1 py-2.5 px-4 rounded-xl font-bold text-sm bg-gradient-to-r from-amber-500 to-amber-600 text-slate-950 flex items-center justify-center gap-2 hover:brightness-110 shadow-lg shadow-amber-500/25 text-center"
-                      >
-                        <FiDownload size={16} /> Download SDM Setup Installer (.exe)
-                      </a>
+                      <>
+                        <a
+                          href={selectedProduct.storeUrl || "https://apps.microsoft.com/detail/9N8SSW2TCSMG?hl=en-us&gl=IN&ocid=pdpshare"}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="flex-1 py-2.5 px-4 rounded-xl font-bold text-sm bg-gradient-to-r from-amber-500 to-amber-600 text-slate-950 flex items-center justify-center gap-2 hover:brightness-110 shadow-lg shadow-amber-500/25 text-center"
+                        >
+                          <FaMicrosoft size={16} /> Microsoft Store
+                        </a>
+                        <a
+                          href={selectedProduct.downloadUrl}
+                          download={selectedProduct.installerFileName}
+                          className="py-2.5 px-4 rounded-xl font-bold text-sm bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/30 text-amber-300 flex items-center justify-center gap-2 text-center"
+                        >
+                          <FiDownload size={16} /> .exe
+                        </a>
+                        <a
+                          href={selectedProduct.edgeAddonUrl || "https://microsoftedge.microsoft.com/addons/detail/softcorp-download-manager/mcienjademjcjoakphjdecomjakfmlmm"}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="py-2.5 px-4 rounded-xl font-bold text-sm bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/30 text-cyan-300 flex items-center justify-center gap-2 text-center"
+                        >
+                          <FaEdge size={16} /> Edge Add-on
+                        </a>
+                      </>
                     ) : selectedProduct.id === "melodrift" ? (
                       <a
                         href={selectedProduct.webUrl}

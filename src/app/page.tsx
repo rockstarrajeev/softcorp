@@ -20,7 +20,7 @@ import {
   FiMaximize2,
   FiGlobe
 } from "react-icons/fi";
-import { FaMicrosoft } from "react-icons/fa";
+import { FaMicrosoft, FaEdge } from "react-icons/fa";
 import Hero from "@/components/sections/Hero";
 import FAQ from "@/components/sections/FAQ";
 import SpotlightCard from "@/components/ui/SpotlightCard";
@@ -223,13 +223,33 @@ export default function Home() {
                     {/* 6. Card Action Buttons (Uniform 40px Height Across All Cards) */}
                     <div className="pt-4 mt-5 border-t border-white/10 flex items-center gap-2 h-14">
                       {isSDM ? (
-                        <a
-                          href={product.downloadUrl}
-                          download={product.installerFileName}
-                          className="w-full h-10 px-3 rounded-xl font-bold text-xs bg-gradient-to-r from-amber-500 to-amber-600 text-slate-950 flex items-center justify-center gap-1.5 hover:brightness-110 shadow-md shadow-amber-500/20 transition-all text-center cursor-pointer"
-                        >
-                          <FiDownload size={14} /> Download Free (.exe)
-                        </a>
+                        <>
+                          <a
+                            href={product.storeUrl || "https://apps.microsoft.com/detail/9N8SSW2TCSMG?hl=en-us&gl=IN&ocid=pdpshare"}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="flex-1 h-10 px-3 rounded-xl font-bold text-xs bg-gradient-to-r from-amber-500 to-amber-600 text-slate-950 flex items-center justify-center gap-1.5 hover:brightness-110 shadow-md shadow-amber-500/20 transition-all text-center"
+                          >
+                            <FaMicrosoft size={13} /> Microsoft Store
+                          </a>
+                          <a
+                            href={product.downloadUrl}
+                            download={product.installerFileName}
+                            title="Direct Setup (.exe)"
+                            className="h-10 px-3 rounded-xl font-bold text-xs bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/30 text-amber-300 flex items-center justify-center gap-1 transition-all shrink-0 cursor-pointer"
+                          >
+                            <FiDownload size={13} /> .exe
+                          </a>
+                          <a
+                            href={product.edgeAddonUrl || "https://microsoftedge.microsoft.com/addons/detail/softcorp-download-manager/mcienjademjcjoakphjdecomjakfmlmm"}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            title="Microsoft Edge Add-on"
+                            className="h-10 px-3 rounded-xl font-bold text-xs bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/30 text-cyan-300 flex items-center justify-center gap-1 transition-all shrink-0"
+                          >
+                            <FaEdge size={13} />
+                          </a>
+                        </>
                       ) : isTradeboard ? (
                         <>
                           <a

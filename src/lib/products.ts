@@ -20,6 +20,7 @@ export interface SoftwareProduct {
   downloadUrl: string;
   privacyUrl?: string;
   storeUrl?: string;
+  edgeAddonUrl?: string;
   playStoreUrl?: string;
   docsUrl?: string;
   webUrl?: string;
@@ -43,7 +44,7 @@ export const SOFTWARE_PRODUCTS: SoftwareProduct[] = [
       "Universal In-Page Video Grabber",
       "Silent Background Tray Persistence"
     ],
-    version: "v1.0.0 (Official Release)",
+    version: "v1.0.2 (Official Release)",
     category: "Network & Media Acceleration",
     platform: "Windows 10 / 11 (64-bit)",
     usdPrice: 0,
@@ -51,10 +52,12 @@ export const SOFTWARE_PRODUCTS: SoftwareProduct[] = [
     installerFileName: "SDM_Setup_v1.0.exe",
     downloadUrl: "/downloads/SDM_Setup_v1.0.exe",
     privacyUrl: "/products/sdm-privacy",
+    storeUrl: "https://apps.microsoft.com/detail/9N8SSW2TCSMG?hl=en-us&gl=IN&ocid=pdpshare",
+    edgeAddonUrl: "https://microsoftedge.microsoft.com/addons/detail/softcorp-download-manager/mcienjademjcjoakphjdecomjakfmlmm",
     badge: "100% Free & Open",
     isComingSoonBeta: false,
     rating: 4.9,
-    downloadsCount: "Official v1.0",
+    downloadsCount: "Official v1.0.2",
     features: [
       "100% Free & Unrestricted Edition — Zero license keys, payment, or credit card required",
       "Up to 500% acceleration via 32-64 parallel socket chunk streams with dynamic load rebalancing",
@@ -69,9 +72,9 @@ export const SOFTWARE_PRODUCTS: SoftwareProduct[] = [
       { label: "License Model", value: "100% Free (Unlimited Lifetime)" },
       { label: "Access", value: "Zero Registration Required" },
       { label: "OS Support", value: "Windows 10/11 (64-bit)" },
-      { label: "Installer Type", value: "Self-Contained Setup (.exe)" },
-      { label: "Package Size", value: "133.13 MB (SHA256 Verified)" },
-      { label: "Browser Extension", value: "Edge Add-ons & Chrome MV3" },
+      { label: "Installer Type", value: "Microsoft Store & Setup (.exe)" },
+      { label: "Package Size", value: "89.06 MB (.exe) / 115.51 MB (Store)" },
+      { label: "Browser Extension", value: "Microsoft Edge Add-ons (MV3)" },
       { label: "Privacy Policy", value: "Zero-Telemetry Architecture" },
       { label: "Engine Core", value: "Bundled Node.js + Tray Daemon" }
     ],
