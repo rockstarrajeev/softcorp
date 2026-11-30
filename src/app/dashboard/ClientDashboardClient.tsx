@@ -1460,7 +1460,7 @@ function ProfileTab({
                 </div>
 
                 <div className="mt-6 p-4 rounded-xl bg-brand-500/5 border border-brand-500/15 text-xs text-slate-300 leading-relaxed">
-                    <strong>Enterprise Settlement Protection:</strong> All commercial invoices are covered under Section 15 of the Micro, Small and Medium Enterprises Development (MSMED) Act, 2006 (Udyam Reg: <span className="text-brand-300 font-mono">UDYAM-UP-50-0298723</span>).
+                    <strong>Enterprise Settlement Protection:</strong> All commercial invoices are covered under Section 15 of the Micro, Small and Medium Enterprises Development (MSMED) Act, 2006 (<span className="text-brand-300 font-mono">MSME Micro Certified</span>).
                 </div>
             </div>
         </div>
@@ -1527,11 +1527,9 @@ function InvoiceModal({
                     <div className="flex justify-between items-start gap-4">
                         <div>
                             <h3 className="text-base font-bold text-white uppercase tracking-wider">SOFTCORP GROUP</h3>
-                            <p className="text-slate-400 text-[11px] mt-0.5">Plot No 17/18, Gulab Ashiyana, Chinhat, Matiyari, Dewa Road</p>
-                            <p className="text-slate-400 text-[11px]">Lucknow, Uttar Pradesh - 226028, India</p>
-                            <p className="text-slate-400 text-[11px]">Email: contact@wesoftcorp.com | Tel: +91 91703 33177</p>
+                            <p className="text-slate-400 text-[11px] mt-0.5">Email: contact@wesoftcorp.com | Tel: +91 91703 33177</p>
                             <p className="text-brand-300 text-[11px] font-mono mt-1 font-semibold">
-                                MSME Udyam: UDYAM-UP-50-0298723
+                                MSME Micro Certified
                             </p>
                         </div>
                         <div className="text-right">
@@ -1609,7 +1607,7 @@ function InvoiceModal({
 
                     {/* Legal note */}
                     <div className="pt-4 border-t border-white/10 text-[10px] text-slate-500 text-center">
-                        This is an official computer-generated receipt issued by SoftCorp Group (UDYAM-UP-50-0298723). Protected under Section 15 of MSMED Act. Thank you for partnering with Softcorp.
+                        This is an official computer-generated receipt issued by SoftCorp Group (MSME Micro Certified). Protected under Section 15 of MSMED Act. Thank you for partnering with Softcorp.
                     </div>
                 </div>
             </motion.div>

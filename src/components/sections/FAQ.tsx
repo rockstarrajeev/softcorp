@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     q: "What global timezones and geographic regions do you support?",
-    a: "SOFTCORP GROUP is a Government of India registered MSME Micro Enterprise (UDYAM-UP-50-0298723) with registered headquarters in Lucknow, India. We provide active enterprise operational coverage across North America, Europe (GMT/CET), the UAE, India, and the Asia-Pacific region, backed by 24/7 telemetry monitoring.",
+    a: "SOFTCORP GROUP is an MSME Micro Certified enterprise. We provide active enterprise operational coverage across North America, Europe (GMT/CET), the UAE, India, and the Asia-Pacific region, backed by 24/7 telemetry monitoring.",
   },
 ];
 

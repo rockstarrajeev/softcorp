@@ -128,7 +128,7 @@ export default function Footer() {
                             <li className="flex items-start gap-3">
                                 <FiMapPin className="mt-0.5 text-cyan-400 shrink-0" size={16} />
                                 <span className="leading-relaxed">
-                                    Lucknow, Uttar Pradesh - 226028, India
+                                    MSME Micro Certified • Global Operations
                                 </span>
                             </li>
                             <li className="flex items-start gap-3">
@@ -150,7 +150,7 @@ export default function Footer() {
                 {/* Bottom Bar with MSMED Act Compliance Notice */}
                 <div className="mt-14 pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
                     <p>
-                        © {new Date().getFullYear()} SOFTCORP GROUP (UDYAM-UP-50-0298723). Protected under Section 15 of MSMED Act. All rights reserved.
+                        © {new Date().getFullYear()} SOFTCORP GROUP • MSME Micro Certified. Protected under Section 15 of MSMED Act. All rights reserved.
                     </p>
                     <div className="flex gap-6">
                         <Link href="/privacy" className="hover:text-cyan-400 transition-colors">

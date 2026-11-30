@@ -37,11 +37,9 @@ export const udyamDataset = {
   enterpriseType: "Micro Enterprise (Services Sector)",
   organizationType: "Proprietary (Sole Proprietorship)",
   registeredOwner: "Rajeev Upadhyay",
-  udyamNumber: "UDYAM-UP-50-0298723",
   registrationDate: "06/09/2026",
   ministry: "Ministry of Micro, Small and Medium Enterprises (MoMSME)",
   portalUrl: "https://udyamregistration.gov.in",
-  address: "Plot No 17/18, Gulab Ashiyana, Behind Kohinoor Pearl Apartments, Chinhat, Matiyari, Dewa Road, Lucknow, Uttar Pradesh, Pin - 226028, India",
   nicCodes: [
     {
       code: "NIC 62011",
@@ -128,9 +126,6 @@ export function UdyamMiniBadge({ className = "" }: { className?: string }) {
       </span>
       <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
       <span className="font-mono font-semibold tracking-wide">MSME Micro Certified</span>
-      <span className="hidden sm:inline text-[11px] text-emerald-400/80 font-mono">
-        (UDYAM-UP-50-0298723)
-      </span>
     </Link>
   );
 }
@@ -140,14 +135,7 @@ export function UdyamMiniBadge({ className = "" }: { className?: string }) {
  * Production-ready showcase for enterprise buyers, compliance teams, and payment gateways.
  */
 export default function UdyamVerification() {
-  const [copied, setCopied] = useState(false);
   const [activeFilter, setActiveFilter] = useState<string>("all");
-
-  const handleCopy = () => {
-    navigator.clipboard.writeText(udyamDataset.udyamNumber);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2500);
-  };
 
   const filteredNIC = udyamDataset.nicCodes.filter((item) => {
     if (activeFilter === "all") return true;
@@ -208,29 +196,16 @@ export default function UdyamVerification() {
               </div>
             </div>
 
-            {/* Registration Number Copy Box */}
+            {/* Certification Status Badge */}
             <div className="flex items-center gap-3 bg-slate-950 border border-slate-800 p-2.5 sm:p-3 rounded-2xl self-start md:self-auto">
               <div>
                 <span className="text-[10px] font-mono uppercase text-slate-400 block tracking-wider font-semibold">
-                  Udyam Registration No.
+                  Enterprise Status
                 </span>
                 <span className="text-sm sm:text-base font-mono font-bold text-emerald-400 tracking-wider">
-                  {udyamDataset.udyamNumber}
+                  MSME Micro Certified
                 </span>
               </div>
-              <button
-                type="button"
-                onClick={handleCopy}
-                className="p-2.5 rounded-xl bg-white/5 border border-white/10 hover:bg-emerald-500/20 hover:border-emerald-500/40 text-slate-300 hover:text-emerald-300 transition-all ml-1 group cursor-pointer"
-                title="Copy Udyam Registration Number"
-                aria-label="Copy Udyam Registration Number"
-              >
-                {copied ? (
-                  <Check className="w-4 h-4 text-emerald-400" />
-                ) : (
-                  <Copy className="w-4 h-4 group-hover:scale-110 transition-transform" />
-                )}
-              </button>
             </div>
           </div>
 
@@ -273,7 +248,7 @@ export default function UdyamVerification() {
             </div>
           </div>
 
-          {/* Registered Office Location Bar */}
+          {/* Enterprise Operations Bar */}
           <div className="p-6 lg:p-8 bg-slate-950/40 border-b border-slate-800/80 flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div className="flex items-start gap-3.5 max-w-3xl">
               <div className="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 shrink-0 mt-0.5">
@@ -281,10 +256,10 @@ export default function UdyamVerification() {
               </div>
               <div>
                 <span className="text-xs font-mono text-cyan-400 font-semibold uppercase tracking-wider block">
-                  Registered Office &amp; Development Center
+                  MSME Micro Certified Operations
                 </span>
                 <p className="text-sm text-slate-200 mt-1 leading-relaxed">
-                  {udyamDataset.address}
+                  Global Remote Enterprise Engineering &amp; Cloud Delivery
                 </p>
               </div>
             </div>

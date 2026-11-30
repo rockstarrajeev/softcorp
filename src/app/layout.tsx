@@ -29,11 +29,10 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://wesoftcorp.com"),
   title: "SOFTCORP GROUP | Enterprise IT Infrastructure & AI Modernization (Govt. MSME Certified)",
   description:
-    "Government of India Certified MSME Micro Enterprise (UDYAM-UP-50-0298723). High-availability IT infrastructure, cloud architecture, and autonomous AI automation. 6+ years experience supporting global giants like Swissport, Air Liquide, and Tata Teleservices.",
+    "MSME Micro Certified Enterprise. High-availability IT infrastructure, cloud architecture, and autonomous AI automation. 6+ years experience supporting global giants like Swissport, Air Liquide, and Tata Teleservices.",
   keywords: [
     "SOFTCORP GROUP",
-    "MSME Certified",
-    "UDYAM-UP-50-0298723",
+    "MSME Micro Certified",
     "IT infrastructure",
     "cloud migration",
     "AI automation",
@@ -59,7 +58,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "SOFTCORP GROUP | Enterprise IT Infrastructure & AI Modernization",
     description:
-      "Government of India Certified MSME Micro Enterprise (UDYAM-UP-50-0298723). Enterprise-grade IT infrastructure, cloud solutions, and autonomous AI modernization.",
+      "MSME Micro Certified Enterprise. Enterprise-grade IT infrastructure, cloud solutions, and autonomous AI modernization.",
     url: "https://wesoftcorp.com",
     siteName: "SOFTCORP GROUP",
     type: "website",

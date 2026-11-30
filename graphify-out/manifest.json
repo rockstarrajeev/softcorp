@@ -55,8 +55,8 @@
     "semantic_hash": ""
   },
   "src/app/ai-solutions/page.tsx": {
-    "mtime": 1793292570.3043172,
-    "ast_hash": "2a4b954da2e7dc3c81fa22cc47f332e3",
+    "mtime": 1796026565.8286746,
+    "ast_hash": "22a8b1cefe14351685d99cb38748565e",
     "semantic_hash": ""
   },
   "src/app/api/admin/messages/route.ts": {
@@ -140,8 +140,8 @@
     "semantic_hash": ""
   },
   "src/app/dashboard/ClientDashboardClient.tsx": {
-    "mtime": 1796020532.7341447,
-    "ast_hash": "87c2c813fb4497c2317dcb173f33e411",
+    "mtime": 1796026557.720391,
+    "ast_hash": "ed8d2c2494290b761367af8adb6ecf6d",
     "semantic_hash": ""
   },
   "src/app/dashboard/error.tsx": {
@@ -155,13 +155,13 @@
     "semantic_hash": ""
   },
   "src/app/layout.tsx": {
-    "mtime": 1792749957.1001694,
-    "ast_hash": "e102c0d468f0ac6f343a9590d292136b",
+    "mtime": 1796026561.2377791,
+    "ast_hash": "81086dc4c10113cbc143dc25213b52a4",
     "semantic_hash": ""
   },
   "src/app/login/page.tsx": {
-    "mtime": 1794826785.7787273,
-    "ast_hash": "413157fbfa3db355b881da3fee204023",
+    "mtime": 1796026509.537886,
+    "ast_hash": "3a8012c818adeedab700a0ae58bb5019",
     "semantic_hash": ""
   },
   "src/app/page.tsx": {
@@ -175,8 +175,8 @@
     "semantic_hash": ""
   },
   "src/components/Footer.tsx": {
-    "mtime": 1794819389.1362898,
-    "ast_hash": "b8a6e4667df8e01f181fd7e9aa04ab43",
+    "mtime": 1796026505.857079,
+    "ast_hash": "a2aa6e7eca7d222da3d2f99be0bad623",
     "semantic_hash": ""
   },
   "src/components/Navbar.tsx": {
@@ -195,8 +195,8 @@
     "semantic_hash": ""
   },
   "src/components/sections/About.tsx": {
-    "mtime": 1792753909.140401,
-    "ast_hash": "ed69205fdb415d9c41bcd08d85f42fe5",
+    "mtime": 1796026511.8991072,
+    "ast_hash": "6d8c2535526c6c6b9fb4c86ea0ef3f03",
     "semantic_hash": ""
   },
   "src/components/sections/CaseStudies.tsx": {
@@ -205,8 +205,8 @@
     "semantic_hash": ""
   },
   "src/components/sections/Contact.tsx": {
-    "mtime": 1792754005.7077866,
-    "ast_hash": "98a571fa3ef261d34b4ef95f362d119f",
+    "mtime": 1796026507.8761387,
+    "ast_hash": "0df220159a735cf44475fb3b829efb1c",
     "semantic_hash": ""
   },
   "src/components/sections/Hero.tsx": {
@@ -225,8 +225,8 @@
     "semantic_hash": ""
   },
   "src/components/sections/Services.tsx": {
-    "mtime": 1794825081.372355,
-    "ast_hash": "d532ea7da07d2ea636c71d2ece7b0904",
+    "mtime": 1796026515.6675587,
+    "ast_hash": "0634e8e592d996cc09ac5a2d9ba925da",
     "semantic_hash": ""
   },
   "src/components/ui/AmbientBackground.tsx": {
@@ -350,13 +350,13 @@
     "semantic_hash": ""
   },
   "src/components/sections/FAQ.tsx": {
-    "mtime": 1792753830.5516982,
-    "ast_hash": "fa154366b0c46c2403a8a01041c4e919",
+    "mtime": 1796026513.3267448,
+    "ast_hash": "42ee1936710b62b649624b3fbc96ffce",
     "semantic_hash": ""
   },
   "src/components/UdyamVerification.tsx": {
-    "mtime": 1791636154.3369553,
-    "ast_hash": "37f07b1e2b2cc1127833ebec9442b0d6",
+    "mtime": 1796026688.7009623,
+    "ast_hash": "a5d943ae0a7600ab06293308feaec4aa",
     "semantic_hash": ""
   },
   "docs/PRICING_RESEARCH.md": {
@@ -570,7 +570,7 @@
     "semantic_hash": ""
   },
   "src/lib/products.ts": {
-    "mtime": 1796022055.6000955,
+    "mtime": 1796022135.5772042,
     "ast_hash": "0a8a22d3a4fba496cc4391bc83ab30f0",
     "semantic_hash": ""
   },
@@ -645,18 +645,18 @@
     "semantic_hash": ""
   },
   "src/app/privacy/page.tsx": {
-    "mtime": 1794312074.0549145,
-    "ast_hash": "2fd51eb19faec3496340a6b7566c9441",
+    "mtime": 1796026569.0297174,
+    "ast_hash": "b9bc5474111309f0e41584e4ffb8ba99",
     "semantic_hash": ""
   },
   "src/app/products/sdm-privacy/page.tsx": {
-    "mtime": 1794333196.81722,
-    "ast_hash": "1ba7b914e0342d73f53324e08db31d45",
+    "mtime": 1796026572.1099415,
+    "ast_hash": "e71b4fc9a91edc4c4b1bfa71938fc213",
     "semantic_hash": ""
   },
   "src/app/terms/page.tsx": {
-    "mtime": 1794312074.1916842,
-    "ast_hash": "b4bb7d201ee347a147c8872d925a0250",
+    "mtime": 1796026577.738923,
+    "ast_hash": "de3a66c479f0c4e3e57277a1a2c43a19",
     "semantic_hash": ""
   },
   "src/app/api/chat/read/route.ts": {

@@ -4,7 +4,7 @@ import AISolutionsClient from "./AISolutionsClient";
 export const metadata: Metadata = {
   title: "Enterprise AI Solutions, Autonomous Multi-Agent Systems & Private RAG | Softcorp Group",
   description:
-    "Government of India Certified MSME (UDYAM-UP-50-0298723) Enterprise AI Solutions Architect. Deploy autonomous multi-agent fleets via Model Context Protocol (MCP), private RAG vector search (Qdrant/pgvector), and sovereign on-premise SLM inference (DeepSeek-R1, Llama 3) with zero data retention.",
+    "MSME Micro Certified Enterprise AI Solutions Architect. Deploy autonomous multi-agent fleets via Model Context Protocol (MCP), private RAG vector search (Qdrant/pgvector), and sovereign on-premise SLM inference (DeepSeek-R1, Llama 3) with zero data retention.",
   keywords: [
     "Enterprise AI Solutions",
     "Autonomous AI Agents",
@@ -79,7 +79,7 @@ const jsonLd = {
         "@type": "Organization",
         "name": "Softcorp Group LLC",
         "url": "https://wesoftcorp.com",
-        "identifier": "UDYAM-UP-50-0298723"
+        "identifier": "MSME Micro Certified"
       },
       "serviceType": "Autonomous Agent Systems & Tool-Calling Integration",
       "areaServed": "Global",

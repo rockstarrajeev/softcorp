@@ -31,7 +31,7 @@ export default function PrivacyPolicyPage() {
           Softcorp Group is committed to complete data privacy and transparency. This policy outlines our absolute zero-telemetry architecture for <strong>Softcorp Download Manager (SDM)</strong>, desktop suites, browser integration extensions, and enterprise web services.
         </p>
         <div className="text-xs font-mono text-slate-500">
-          Last Updated: {lastUpdated} • Entity: SOFTCORP GROUP (UDYAM-UP-50-0298723)
+          Last Updated: {lastUpdated} • Entity: SOFTCORP GROUP (MSME Micro Certified)
         </div>
       </div>
 
@@ -141,8 +141,7 @@ export default function PrivacyPolicyPage() {
           </p>
           <div className="bg-slate-950/60 p-4 rounded-xl border border-white/5 space-y-1 text-xs">
             <div><strong className="text-white">Legal Entity:</strong> SOFTCORP GROUP</div>
-            <div><strong className="text-white">Enterprise Registration:</strong> UDYAM-UP-50-0298723 (Govt. of India MSME)</div>
-            <div><strong className="text-white">Registered Headquarters:</strong> Chinhat, Dewa Road, Lucknow, Uttar Pradesh - 226028, India</div>
+            <div><strong className="text-white">Enterprise Status:</strong> MSME Micro Certified</div>
             <div><strong className="text-white">Support Email:</strong> <a href="mailto:softcorp@wesoftcorp.com" className="text-cyan-400 underline">softcorp@wesoftcorp.com</a></div>
             <div><strong className="text-white">Official Website:</strong> <a href="https://wesoftcorp.com" className="text-cyan-400 underline">https://wesoftcorp.com</a></div>
           </div>

@@ -60,7 +60,7 @@ export default function About() {
                         <div className="space-y-4 text-slate-300 leading-relaxed text-base md:text-lg">
                             <p>
                                 I am <strong className="text-white font-semibold">Rajeev Upadhyay</strong>, 
-                                founder of <strong className="text-white font-semibold">SOFTCORP GROUP</strong> (Government of India MSME Registered: UDYAM-UP-50-0298723) 
+                                founder of <strong className="text-white font-semibold">SOFTCORP GROUP</strong> (MSME Micro Certified) 
                                 and an Infrastructure Support Engineer with over 6 years of specialized engineering experience supporting mission-critical enterprise systems.
                             </p>
                             <p>

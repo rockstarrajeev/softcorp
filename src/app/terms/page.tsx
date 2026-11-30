@@ -31,7 +31,7 @@ export default function TermsOfServicePage() {
           These Terms of Service and End User License Agreement (&quot;Agreement&quot;) constitute a legally binding agreement between you and <strong>SOFTCORP GROUP</strong> governing your access to and use of <strong>Softcorp Download Manager (SDM)</strong>, desktop applications, browser companion extensions, and associated web services.
         </p>
         <div className="text-xs font-mono text-slate-500">
-          Last Updated: {lastUpdated} • Entity: SOFTCORP GROUP (UDYAM-UP-50-0298723)
+          Last Updated: {lastUpdated} • Entity: SOFTCORP GROUP (MSME Micro Certified)
         </div>
       </div>
 
@@ -156,13 +156,12 @@ export default function TermsOfServicePage() {
             <span className="text-cyan-400">8.</span> Governing Law &amp; Legal Entity
           </h2>
           <p>
-            This Agreement shall be governed by and construed in accordance with the laws of the Republic of India. Any disputes arising under or in connection with this Agreement shall be subject to the exclusive jurisdiction of the competent courts in Lucknow, Uttar Pradesh, India.
+            This Agreement shall be governed by and construed in accordance with the laws of the Republic of India. Any disputes arising under or in connection with this Agreement shall be subject to the exclusive jurisdiction of the competent courts in India.
           </p>
           <div className="bg-slate-950/60 p-4 rounded-xl border border-white/5 space-y-1 text-xs mt-3">
             <div><strong className="text-white">Legal Entity:</strong> SOFTCORP GROUP</div>
-            <div><strong className="text-white">Enterprise Registration:</strong> UDYAM-UP-50-0298723 (Govt. of India MSME)</div>
+            <div><strong className="text-white">Enterprise Status:</strong> MSME Micro Certified</div>
             <div><strong className="text-white">Chief Architect:</strong> Rajeev Upadhyay</div>
-            <div><strong className="text-white">Registered Headquarters:</strong> Chinhat, Dewa Road, Lucknow, Uttar Pradesh - 226028, India</div>
             <div><strong className="text-white">Legal Email:</strong> <a href="mailto:softcorp@wesoftcorp.com" className="text-cyan-400 underline">softcorp@wesoftcorp.com</a></div>
             <div><strong className="text-white">Official Website:</strong> <a href="https://wesoftcorp.com" className="text-cyan-400 underline">https://wesoftcorp.com</a></div>
           </div>

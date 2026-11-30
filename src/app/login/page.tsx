@@ -422,7 +422,7 @@ export default function LoginPage() {
                             </div>
 
                             <div className="p-3 bg-brand-500/5 border border-brand-500/15 rounded-xl text-[11px] text-slate-400 mb-4">
-                                <strong>Registered Office:</strong> Plot No 17/18, Gulab Ashiyana, Chinhat, Matiyari, Dewa Road, Lucknow, UP 226028, India • MoMSME Reg: <span className="text-brand-300">UDYAM-UP-50-0298723</span>
+                                <strong>Enterprise Status:</strong> SOFTCORP GROUP • <span className="text-brand-300">MSME Micro Certified</span>
                             </div>
 
                             <button

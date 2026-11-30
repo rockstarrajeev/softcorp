@@ -49,7 +49,7 @@ export default function Services() {
                     className="text-center mb-10"
                 >
                     <span className="inline-block px-3.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-xs font-semibold uppercase tracking-wider mb-3">
-                        Government of India MSME Certified Activities (UDYAM-UP-50-0298723)
+                        MSME Micro Certified Activities
                     </span>
                     <h2 className="text-3xl md:text-5xl font-extrabold text-white mb-4 tracking-tight">
                         Our Core <span className="gradient-text-animated">Service Offerings</span>

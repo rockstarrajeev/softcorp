@@ -115,12 +115,12 @@ export default function Contact() {
                                     <FiMapPin size={18} className="text-white" />
                                 </div>
                                 <div>
-                                    <p className="text-white font-semibold text-sm">Registered Operations &amp; HQ</p>
+                                    <p className="text-white font-semibold text-sm">Enterprise Certification</p>
                                     <p className="text-slate-300 text-xs leading-relaxed">
-                                        Lucknow, Uttar Pradesh - 226028, India
+                                        Global Remote Operations &amp; Delivery
                                     </p>
                                     <span className="inline-block text-[11px] font-mono text-emerald-400 mt-0.5">
-                                        MSME Reg: UDYAM-UP-50-0298723
+                                        MSME Micro Certified
                                     </span>
                                 </div>
                             </div>
