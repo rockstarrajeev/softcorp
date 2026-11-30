@@ -21,6 +21,7 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   compress: true,
   experimental: {
+    agentUpgrade: "security",
     optimizePackageImports: [
       "react-icons",
       "lucide-react",
