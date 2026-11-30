@@ -44,7 +44,7 @@ export const SOFTWARE_PRODUCTS: SoftwareProduct[] = [
       "Universal In-Page Video Grabber",
       "Silent Background Tray Persistence"
     ],
-    version: "v1.0.2 (Official Release)",
+    version: "v1.0.3 (Official Release)",
     category: "Network & Media Acceleration",
     platform: "Windows 10 / 11 (64-bit)",
     usdPrice: 0,
@@ -57,7 +57,7 @@ export const SOFTWARE_PRODUCTS: SoftwareProduct[] = [
     badge: "100% Free & Open",
     isComingSoonBeta: false,
     rating: 4.9,
-    downloadsCount: "Official v1.0.2",
+    downloadsCount: "Official v1.0.3",
     features: [
       "100% Free & Unrestricted Edition — Zero license keys, payment, or credit card required",
       "Up to 500% acceleration via 32-64 parallel socket chunk streams with dynamic load rebalancing",
@@ -73,7 +73,7 @@ export const SOFTWARE_PRODUCTS: SoftwareProduct[] = [
       { label: "Access", value: "Zero Registration Required" },
       { label: "OS Support", value: "Windows 10/11 (64-bit)" },
       { label: "Installer Type", value: "Microsoft Store & Setup (.exe)" },
-      { label: "Package Size", value: "89.06 MB (.exe) / 115.51 MB (Store)" },
+      { label: "Package Size", value: "89.07 MB (.exe) / 115.51 MB (Store)" },
       { label: "Browser Extension", value: "Microsoft Edge Add-ons (MV3)" },
       { label: "Privacy Policy", value: "Zero-Telemetry Architecture" },
       { label: "Engine Core", value: "Bundled Node.js + Tray Daemon" }

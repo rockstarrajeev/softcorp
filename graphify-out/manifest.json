@@ -45,12 +45,12 @@
     "semantic_hash": ""
   },
   "src/app/admin/AdminDashboardClient.tsx": {
-    "mtime": 1796020448.349399,
+    "mtime": 1796020532.0437336,
     "ast_hash": "b0528191290f3611e872b57889924c14",
     "semantic_hash": ""
   },
   "src/app/admin/page.tsx": {
-    "mtime": 1796020438.1001604,
+    "mtime": 1796020532.547491,
     "ast_hash": "ee1a5b4d98993e2669f980d712db417d",
     "semantic_hash": ""
   },
@@ -140,7 +140,7 @@
     "semantic_hash": ""
   },
   "src/app/dashboard/ClientDashboardClient.tsx": {
-    "mtime": 1796020449.3512466,
+    "mtime": 1796020532.7341447,
     "ast_hash": "87c2c813fb4497c2317dcb173f33e411",
     "semantic_hash": ""
   },
@@ -565,13 +565,13 @@
     "semantic_hash": ""
   },
   "src/app/products/page.tsx": {
-    "mtime": 1796020447.3009324,
+    "mtime": 1796020532.803869,
     "ast_hash": "0a251930fb1e5cb15ee5d1ba7bc88956",
     "semantic_hash": ""
   },
   "src/lib/products.ts": {
-    "mtime": 1796012616.5512655,
-    "ast_hash": "476eb256c880dfde3ba958323d96384c",
+    "mtime": 1796022055.6000955,
+    "ast_hash": "0a8a22d3a4fba496cc4391bc83ab30f0",
     "semantic_hash": ""
   },
   "src/app/about/page.tsx": {
@@ -600,7 +600,7 @@
     "semantic_hash": ""
   },
   "src/components/ThemeProvider.tsx": {
-    "mtime": 1796020444.0893302,
+    "mtime": 1796020532.864521,
     "ast_hash": "bd33da240633a26bf48ef21b5b5a9763",
     "semantic_hash": ""
   },
@@ -665,7 +665,7 @@
     "semantic_hash": ""
   },
   "src/app/api/chat/route.ts": {
-    "mtime": 1796020442.1484792,
+    "mtime": 1796020532.6339364,
     "ast_hash": "ede947a230c7e933ff8d7b8c0472dfd5",
     "semantic_hash": ""
   },
