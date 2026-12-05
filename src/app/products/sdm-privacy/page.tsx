@@ -37,7 +37,7 @@ export default function SDMPrivacyPage() {
           This privacy policy specifically governs <strong>Softcorp Download Manager (SDM)</strong>, including the Windows Desktop Application, the Microsoft Edge Add-on, and the Google Chrome Extension. Softcorp Group operates under an uncompromising <strong>zero-telemetry and privacy-by-design</strong> architecture.
         </p>
         <div className="text-xs font-mono text-slate-500">
-          Last Updated: {lastUpdated} • Product: SDM v1.1.1 (Desktop &amp; MV3 Extension) • Entity: SOFTCORP GROUP (MSME Micro Certified)
+          Last Updated: {lastUpdated} • Product: SDM v1.2.0 (Windows, Android &amp; MV3 Extension) • Entity: SOFTCORP GROUP (MSME Micro Certified)
         </div>
       </div>
 
