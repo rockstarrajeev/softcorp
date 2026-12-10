@@ -200,20 +200,19 @@
     - End-to-end message creation, unread counting, and status announcement verified in SQLite.
 
 ## State Checkpoint
-- **Timestamp:** 2026-11-30T15:18:00+05:30
+- **Timestamp:** 2026-12-10T14:50:00+05:30
 - **Session State:** `completed`
-- **Active Task:** Compliance Cleanup (Removed Lucknow Address & UDYAM Number, Retained `MSME Micro Certified`), Tradeboard `$4,999 USD` Pricing, Standardized `1 USD = ₹85 INR` Conversions, and 1 GB RAM OCI `deploy.sh` Hardening.
+- **Active Task:** Updated SDM on Softcorp homepage, Products page, and details popup modal to show only **Microsoft Store** and **Browser Extension** buttons (`v1.2.0`), removing direct `.exe` download links.
 - **Key Files Modified:**
-  - `src/lib/products.ts` & `src/utils/serviceData.ts` — Standardized all product & 20-service USD/INR conversions at `1 USD = ₹85 INR`; updated Tradeboard Algo Platform to `$4,999 USD` / `₹4,24,915 INR` and SDM to `v1.0.3`.
-  - `src/app/products/page.tsx` — Matched SDM card layout with grid (Store/exe/Edge buttons in popup modal) and highlighted Tradeboard price badge.
-  - `Footer.tsx`, `Contact.tsx`, `About.tsx`, `FAQ.tsx`, `Services.tsx`, `UdyamVerification.tsx`, `layout.tsx`, `ai-solutions/page.tsx`, `login/page.tsx`, `ClientDashboardClient.tsx`, `privacy/page.tsx`, `products/sdm-privacy/page.tsx`, `terms/page.tsx` — Removed Lucknow address & UDYAM number, retained `MSME Micro Certified` tag.
-  - `deploy.sh` — Hardened for 1 GB RAM OCI Free Tier VM (2 GB swap check, `--max-old-space-size=768` for `npm install --no-audit --no-fund --prefer-offline`, `--max-old-space-size=1536` for `next build`).
+  - `src/app/page.tsx` — Removed direct `.exe` button from homepage SDM card; kept **Microsoft Store** + **Extension**.
+  - `src/app/products/page.tsx` — Removed `Setup (.exe)` / `.exe` buttons from both SDM action sections; kept **Microsoft Store** + **Browser Extension**.
+  - `src/lib/products.ts` — Pointed `downloadUrl` to Microsoft Store listing (`9N8SSW2TCSMG`) and updated specs to `Microsoft Store` (`115.51 MB`).
 - **Verification Summary:**
-  - `npx eslint --quiet`: 0 errors.
   - `npx tsc --noEmit`: 0 errors.
+  - `npm run lint`: 0 errors, 49 pre-existing warnings.
   - `npm run build`: 41 routes compiled cleanly on Next.js `16.4.6`.
 - **Next Action for Next Session:**
-  - Run OCI deployment command from PowerShell to sync live `wesoftcorp.com`.
+  - Run `cd ~/softcorp && git pull origin main && ./deploy.sh` on OCI VM (`ubuntu@144.24.147.231`) once SSH key path is used.
 
 
 
