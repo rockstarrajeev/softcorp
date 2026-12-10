@@ -576,37 +576,30 @@ export default function ProductsPage() {
 
                   {/* Pinned Action & Download Options Footer */}
                   <div className="shrink-0 px-5 sm:px-6 py-3.5 border-t border-white/10 bg-slate-950/90 backdrop-blur-md z-10">
-                    {/* SDM: Microsoft Store + Direct .exe + Edge Add-on */}
+                    {/* SDM: Microsoft Store + Extension */}
                     {selectedProduct.id === "sdm" && (
                       <div className="space-y-2.5">
-                        <a
-                          href={selectedProduct.storeUrl || "https://apps.microsoft.com/detail/9N8SSW2TCSMG?hl=en-us&gl=IN&ocid=pdpshare"}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="w-full py-2.5 px-4 rounded-xl font-bold text-sm bg-gradient-to-r from-amber-500 via-amber-400 to-amber-500 text-slate-950 flex items-center justify-center gap-2 hover:brightness-110 shadow-lg shadow-amber-500/25 transition-all cursor-pointer text-center"
-                        >
-                          <FaMicrosoft size={16} /> Get on Microsoft Store (Free)
-                        </a>
-                        <div className="grid grid-cols-2 gap-2.5">
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                           <a
-                            href={selectedProduct.downloadUrl}
-                            download={selectedProduct.installerFileName}
-                            className="py-2 px-3 rounded-xl font-bold text-xs bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/30 text-amber-300 flex items-center justify-center gap-1.5 transition-all cursor-pointer text-center"
+                            href={selectedProduct.storeUrl || "https://apps.microsoft.com/detail/9N8SSW2TCSMG?hl=en-us&gl=IN&ocid=pdpshare"}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="py-2.5 px-4 rounded-xl font-bold text-sm bg-gradient-to-r from-amber-500 via-amber-400 to-amber-500 text-slate-950 flex items-center justify-center gap-2 hover:brightness-110 shadow-lg shadow-amber-500/25 transition-all cursor-pointer text-center"
                           >
-                            <FiDownload size={14} /> Setup (.exe) • 89 MB
+                            <FaMicrosoft size={16} /> Microsoft Store (Free)
                           </a>
                           <a
                             href={selectedProduct.edgeAddonUrl || "https://microsoftedge.microsoft.com/addons/detail/softcorp-download-manager/mcienjademjcjoakphjdecomjakfmlmm"}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="py-2 px-3 rounded-xl font-bold text-xs bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/30 text-cyan-300 flex items-center justify-center gap-1.5 transition-all text-center"
+                            className="py-2.5 px-4 rounded-xl font-bold text-sm bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/30 text-cyan-300 flex items-center justify-center gap-2 transition-all text-center"
                           >
-                            <FaEdge size={14} /> Edge Add-on
+                            <FaEdge size={16} /> Browser Extension
                           </a>
                         </div>
                         <div className="flex items-center justify-between text-[11px] text-slate-400 px-1">
                           <span className="flex items-center gap-1 text-emerald-400 font-medium">
-                            <FiCheck size={12} /> SHA256 Verified Clean
+                            <FiCheck size={12} /> Official Microsoft Store Release
                           </span>
                           <Link
                             href="/products/sdm-privacy"
@@ -748,19 +741,12 @@ export default function ProductsPage() {
                           <FaMicrosoft size={16} /> Microsoft Store
                         </a>
                         <a
-                          href={selectedProduct.downloadUrl}
-                          download={selectedProduct.installerFileName}
-                          className="py-2.5 px-4 rounded-xl font-bold text-sm bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/30 text-amber-300 flex items-center justify-center gap-2 text-center"
-                        >
-                          <FiDownload size={16} /> .exe
-                        </a>
-                        <a
                           href={selectedProduct.edgeAddonUrl || "https://microsoftedge.microsoft.com/addons/detail/softcorp-download-manager/mcienjademjcjoakphjdecomjakfmlmm"}
                           target="_blank"
                           rel="noopener noreferrer"
                           className="py-2.5 px-4 rounded-xl font-bold text-sm bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/30 text-cyan-300 flex items-center justify-center gap-2 text-center"
                         >
-                          <FaEdge size={16} /> Edge Add-on
+                          <FaEdge size={16} /> Browser Extension
                         </a>
                       </>
                     ) : selectedProduct.id === "melodrift" ? (

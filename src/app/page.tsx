@@ -233,21 +233,13 @@ export default function Home() {
                             <FaMicrosoft size={13} /> Microsoft Store
                           </a>
                           <a
-                            href={product.downloadUrl}
-                            download={product.installerFileName}
-                            title="Direct Setup (.exe)"
-                            className="h-10 px-3 rounded-xl font-bold text-xs bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/30 text-amber-300 flex items-center justify-center gap-1 transition-all shrink-0 cursor-pointer"
-                          >
-                            <FiDownload size={13} /> .exe
-                          </a>
-                          <a
                             href={product.edgeAddonUrl || "https://microsoftedge.microsoft.com/addons/detail/softcorp-download-manager/mcienjademjcjoakphjdecomjakfmlmm"}
                             target="_blank"
                             rel="noopener noreferrer"
-                            title="Microsoft Edge Add-on"
-                            className="h-10 px-3 rounded-xl font-bold text-xs bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/30 text-cyan-300 flex items-center justify-center gap-1 transition-all shrink-0"
+                            title="Browser Extension (Edge Add-on)"
+                            className="h-10 px-3.5 rounded-xl font-bold text-xs bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/30 text-cyan-300 flex items-center justify-center gap-1.5 transition-all shrink-0"
                           >
-                            <FaEdge size={13} />
+                            <FaEdge size={13} /> Extension
                           </a>
                         </>
                       ) : isTradeboard ? (
